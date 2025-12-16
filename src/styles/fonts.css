@@ -1,0 +1,19 @@
+/* Base system stack */
+body, html { font-family: system-ui, Avenir, Helvetica, Arial, sans-serif; }
+
+/* Brand fonts (served from /public/fonts). Applied selectively in components. */
+@font-face {
+	font-family: 'Ambev Alpha';
+	src: url('/fonts/AmbevAlpha1-Bold.ttf') format('truetype');
+	font-weight: 700;
+	font-style: normal;
+	font-display: swap;
+}
+
+@font-face {
+	font-family: 'Ambev Curva';
+	src: url('/fonts/AmbevCurva-Regular.ttf') format('truetype');
+	font-weight: 400;
+	font-style: normal;
+	font-display: swap;
+}

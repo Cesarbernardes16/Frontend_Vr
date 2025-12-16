@@ -1,0 +1,61 @@
+/* Copied from project/components/Dashboard.module.css */
+.container {
+  display: flex;
+  min-height: 100vh;
+  background: #f5f5f5;
+  transition: background 0.3s;
+}
+
+:global(.dark) .container {
+  background: #0a0f1a;
+}
+
+.mainContent {
+  flex: 1;
+  margin-left: 260px;
+  transition: margin-left 0.3s ease;
+  padding: 32px;
+}
+
+.mainContent.collapsed {
+  margin-left: 80px;
+}
+
+.topBar {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 24px;
+}
+
+.mobileHamburger {
+  display: none;
+  background: none;
+  border: none;
+  margin-right: 12px;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .mainContent {
+    margin-left: 0;
+    padding: 20px;
+    overflow-x: hidden;
+    box-sizing: border-box;
+  }
+  
+  .mainContent.collapsed {
+    margin-left: 0;
+  }
+  .mobileHamburger {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .topBar { justify-content: flex-start; }
+  /* Extra safety: prevent any horizontal overflow on small screens */
+  .mainContent, .container {
+    max-width: 100%;
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+}

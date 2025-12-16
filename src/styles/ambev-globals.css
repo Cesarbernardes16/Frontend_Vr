@@ -1,0 +1,107 @@
+/* Ambev global design tokens (pure CSS, no Tailwind) */
+
+:root {
+  --font-size: 16px;
+  --background: #ffffff;
+  --foreground: oklch(0.145 0 0);
+  --card: #ffffff;
+  --card-foreground: oklch(0.145 0 0);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.145 0 0);
+  --primary: #003D7A; /* Azul Ambev */
+  --primary-foreground: oklch(1 0 0);
+  --secondary: #FFD100; /* Amarelo Ambev */
+  --secondary-foreground: #003D7A;
+  --muted: #ececf0;
+  --muted-foreground: #717182;
+  --accent: #FFD100; /* Amarelo Ambev */
+  --accent-foreground: #003D7A;
+  --destructive: #E4002B; /* Vermelho Ambev */
+  --destructive-foreground: #ffffff;
+  --border: rgba(0, 0, 0, 0.1);
+  --input: transparent;
+  --input-background: #f3f3f5;
+  --switch-background: #cbced4;
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --ring: #003D7A;
+  --chart-1: #FFD100;
+  --chart-2: #003D7A;
+  --chart-3: #E4002B;
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --radius: 0.625rem;
+  --sidebar: #003D7A; /* Azul Ambev */
+  --sidebar-foreground: #ffffff;
+  --sidebar-primary: #FFD100; /* Amarelo Ambev */
+  --sidebar-primary-foreground: #003D7A;
+  --sidebar-accent: #002855; /* Azul mais escuro */
+  --sidebar-accent-foreground: #ffffff;
+  --sidebar-border: #002855;
+  --sidebar-ring: #FFD100;
+
+  /* Ambev Colors */
+  --ambev-yellow: #FFD100;
+  --ambev-blue: #003D7A;
+  --ambev-blue-dark: #002855;
+  --ambev-red: #E4002B;
+}
+
+.dark {
+  --background: oklch(0.145 0 0);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.145 0 0);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.145 0 0);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: oklch(0.985 0 0);
+  --primary-foreground: oklch(0.205 0 0);
+  --secondary: oklch(0.269 0 0);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.269 0 0);
+  --muted-foreground: oklch(0.708 0 0);
+  --accent: oklch(0.269 0 0);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.396 0.141 25.723);
+  --destructive-foreground: oklch(0.637 0.237 25.331);
+  --border: oklch(0.269 0 0);
+  --input: oklch(0.269 0 0);
+  --ring: oklch(0.439 0 0);
+  --font-weight-medium: 500;
+  --font-weight-normal: 400;
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --sidebar: oklch(0.205 0 0);
+  --sidebar-foreground: oklch(0.985 0 0);
+  --sidebar-primary: oklch(0.488 0.243 264.376);
+  --sidebar-primary-foreground: oklch(0.985 0 0);
+  --sidebar-accent: oklch(0.269 0 0);
+  --sidebar-accent-foreground: oklch(0.985 0 0);
+  --sidebar-border: oklch(0.269 0 0);
+  --sidebar-ring: oklch(0.439 0 0);
+}
+
+html { font-size: var(--font-size); }
+
+body {
+  margin: 0;
+  color: var(--foreground);
+  background: var(--background);
+  /* Base stays system stack; Ambev fonts applied selectively */
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+/* Basic element defaults to approximate the base layer without Tailwind */
+button, input, select, textarea {
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+/* Provide a subtle default focus ring using --ring var */
+:focus-visible {
+  outline: 2px solid color-mix(in oklch, var(--ring) 50%, transparent);
+  outline-offset: 2px;
+}

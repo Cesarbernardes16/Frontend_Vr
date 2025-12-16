@@ -1,0 +1,31 @@
+/* Copied from project/components/ThemeToggle.module.css */
+.toggleButton {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.toggleButton:hover {
+  background: rgba(255, 255, 255, 0.15);
+  border-color: rgba(255, 255, 255, 0.3);
+  transform: scale(1.05);
+}
+
+:global(.dark) .toggleButton {
+  background: rgba(255, 209, 0, 0.1);
+  border-color: rgba(255, 209, 0, 0.2);
+  color: #FFD100;
+}
+
+:global(.dark) .toggleButton:hover {
+  background: rgba(255, 209, 0, 0.15);
+  border-color: rgba(255, 209, 0, 0.3);
+}
